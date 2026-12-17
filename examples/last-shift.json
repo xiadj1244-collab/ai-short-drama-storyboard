@@ -1,0 +1,26 @@
+{
+  "target_ms": 12000,
+  "shots": [
+    {"id":"01-01","start_ms":0,"end_ms":3000,
+     "in":{"key":"梅右手","axis":"南","look":"门"},
+     "out":{"key":"柜台中央","axis":"南","look":"门"},
+     "change":"梅把钥匙放在柜台中央，松手。"},
+    {"id":"01-02","start_ms":3000,"end_ms":6500,
+     "in":{"key":"柜台中央","axis":"南","look":"门"},
+     "out":{"key":"柜台中央","axis":"南","look":"门"}},
+    {"id":"01-03","start_ms":6500,"end_ms":9200,
+     "in":{"key":"柜台中央","axis":"南","look":"门"},
+     "out":{"key":"柜台中央","axis":"南","look":"钥匙"},
+     "change":"梅把视线从门口落到钥匙。"},
+    {"id":"01-04","start_ms":9200,"end_ms":12000,
+     "in":{"key":"柜台中央","axis":"南","look":"钥匙"},
+     "out":{"key":"梅右手","axis":"南","look":"钥匙"},
+     "change":"梅的右手重新拿起钥匙。"}
+  ],
+  "audio":[
+    {"track":"环境","text":"门外雨声","start_ms":0,"end_ms":12000},
+    {"track":"音效","text":"钥匙轻碰木面","start_ms":2000,"end_ms":2200},
+    {"track":"门外女孩","text":"师傅，我妈那双鞋，还能修吗？","start_ms":4100,"end_ms":7600},
+    {"track":"梅","text":"能。","start_ms":10300,"end_ms":10800}
+  ]
+}
